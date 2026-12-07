@@ -1,4 +1,4 @@
-const CACHE = 'tactical-ops-v2';
+const CACHE = 'tactical-ops-v3';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon-v2.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', function(e){
